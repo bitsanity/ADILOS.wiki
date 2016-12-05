@@ -4,4 +4,4 @@
 
 Video [presentation](https://youtu.be/ZR_fEknTFFE) explaining concept
 
-Video [demonstration](https://youtu.be/Uzi3Tbkvagg) demonstration of gatekeeper
+Video [demonstration](https://youtu.be/Uzi3Tbkvagg) of gatekeeper
