@@ -2,5 +2,5 @@
 
 ## External Links:
 
-Video [presentation](https://youtu.be/ZR_fEknTFFE) explaining overall idea
-
+Video [presentation](https://youtu.be/ZR_fEknTFFE) explaining concept
+Video [demonstration](https://youtu.be/Uzi3Tbkvagg) demonstrating gatekeeper
