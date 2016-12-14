@@ -2,10 +2,10 @@
 
 ## External Links:
 
-Video [presentation](https://youtu.be/ZR_fEknTFFE) explaining concept
+Overall concept, keymaster+gatekeeper:
+* Video [presentation](https://youtu.be/ZR_fEknTFFE)
+* Video [demonstration](https://youtu.be/Uzi3Tbkvagg)
 
-Video [demonstration](https://youtu.be/Uzi3Tbkvagg) of gatekeeper
-
-Video [presentation](https://youtu.be/uUx9jQOyqf8) explaining network access
-
-Video [demonstration](https://youtu.be/ahdL_3taBQQ) of agent/server operation
+Updated protocol enabling network access, kgagent+kgserver:
+* Video [presentation](https://youtu.be/uUx9jQOyqf8)
+* Video [demonstration](https://youtu.be/ahdL_3taBQQ)
