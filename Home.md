@@ -1,5 +1,9 @@
 # Welcome to the ADILOS wiki!
 
+Please have a look at the whitepaper:
+* [ODT](https://github.com/bitsanity/ADILOS/blob/master/whitepaper-adilos.odt)
+* [PDF](https://github.com/bitsanity/ADILOS/blob/master/whitepaper-adilos.pdf)
+
 ## External Links:
 
 Overall concept, keymaster+gatekeeper:
