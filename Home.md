@@ -6,6 +6,8 @@ Please have a look at the whitepaper:
 
 ## External Links:
 
+Illustration of identification use case: [Cryptographic SSN](https://youtu.be/vU9M11hJgXo)
+
 Overall concept, keymaster+gatekeeper:
 * Video [presentation](https://youtu.be/ZR_fEknTFFE)
 * Video [demonstration](https://youtu.be/Uzi3Tbkvagg)
